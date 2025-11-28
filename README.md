@@ -51,28 +51,10 @@ The **Advanced Encryption Tool** is a robust Python-based application designed t
    python ADVANCED-ENCRYPTION-TOOL.py
    ```
 
-## Usage
-### Encrypt a File
-```plaintext
-Do you want to (E)ncrypt or (D)ecrypt? e
-Enter the file path: secret.txt
-Enter the output file path: encrypted.dat
-```
-#### Output:
-```plaintext
-File encrypted successfully: encrypted.dat
-```
 
-### Decrypt a File
-```plaintext
-Do you want to (E)ncrypt or (D)ecrypt? d
-Enter the file path: encrypted.dat
-Enter the output file path: decrypted.txt
-```
-#### Example Output:
-```plaintext
-File decrypted successfully: decrypted.txt
-```
+*OUTPUT*:
+
+<img width="967" height="589" alt="Image" src="https://github.com/user-attachments/assets/4656115b-ae03-4c7d-8a5b-0600920ab9fc" />
 
 ## Customization
 - Modify `AES.MODE_CBC` to **GCM mode** for authenticated encryption.
